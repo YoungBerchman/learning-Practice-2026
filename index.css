@@ -1,0 +1,39 @@
+.header{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.sub-header{
+    width: 30%;
+    height: 320px;
+    border: 1px solid black;
+    position: relative;
+}
+.mini{
+    width: 20%;
+    height: 80px;
+    background-color: red;
+    position: relative;
+    left: 50px;
+    top: 20px;
+}
+.mini1{
+    width: 20%;
+    height: 80px;
+    background-color: blue;
+}
+.mini2{
+    width: 20%;
+    height: 80px;
+    background-color: purple;
+    position: absolute;
+    right: 5px;
+    z-index: -1;
+}
+.mini3{
+    width: 20%;
+    height: 80px;
+    background-color: limegreen;
+}
