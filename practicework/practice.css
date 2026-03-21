@@ -1,0 +1,55 @@
+/* Container */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Button */
+.dropbtn {
+  background-color: blue;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Dropdown content (hidden by default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 150px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+}
+
+/* Links inside dropdown */
+.dropdown-content a {
+  color: black;
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+  transition:all 0.2s ease
+}
+
+/* Hover effect */
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+
+/* Show dropdown when hovering */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* @keyframes slide {
+  0% { transform: translateX(0); background: red; }
+  50% { transform: translateX(100px); background: blue; }
+  100% { transform: translateX(0); background: red; }
+} */
+
+/* .box {
+  width: 100px;
+  height: 100px;
+  background: red;
+  animation: slide 3s infinite;
+} */
